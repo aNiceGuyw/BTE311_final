@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #1a1a1a;
+    color: #fff;
+    padding: 20px;
+}
+
+.konteyner {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    background: #3b82f6;
+    color: white;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header h1 {
+    margin: 10px 0 5px;
+}
+
+header p {
+    color: #888;
+}
+
+.arama {
+    display: flex;
+    gap: 10px;
+    max-width: 400px;
+    margin: 0 auto 30px;
+}
+
+.arama input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background: #222;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.arama button {
+    padding: 10px 20px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.arama button:disabled {
+    opacity: 0.5;
+}
+
+.dil-secici {
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background: #222;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.filtreler {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filtreler select {
+    padding: 8px 12px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background: #222;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.durum,
+.bos,
+.hata {
+    text-align: center;
+    padding: 50px;
+    color: #888;
+}
+
+.yukleyici {
+    width: 30px;
+    height: 30px;
+    border: 3px solid #333;
+    border-top-color: #3b82f6;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.bos span {
+    font-size: 50px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.hata {
+    color: #f87171;
+    background: #2a1515;
+    border-radius: 5px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.istatistik {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #888;
+}
+
+.istatistik strong {
+    color: #3b82f6;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.haber-karti {
+    background: #222;
+    border-radius: 8px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+}
+
+.haber-karti:hover {
+    background: #2a2a2a;
+}
+
+.haber-resim {
+    height: 150px;
+    background: #333;
+    position: relative;
+}
+
+.haber-resim img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.resim-yok {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+}
+
+.kaynak {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: #3b82f6;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+}
+
+.haber-icerik {
+    padding: 15px;
+}
+
+.haber-icerik h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.haber-icerik p {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #666;
+    padding-top: 10px;
+    border-top: 1px solid #333;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+    margin-top: 30px;
+    border-top: 1px solid #333;
+}
+
+footer a {
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .arama {
+        flex-direction: column;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
